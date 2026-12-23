@@ -108,4 +108,4 @@ task-manager/
 
 ## Contesto
 
-Progetto realizzato durante lo stage da sviluppatore web presso Geekcreations S.r.l. (giugno–luglio 2026).
+Progetto realizzato durante lo stage da sviluppatore web presso GeeksCreations S.r.l. (giugno–luglio 2026).
